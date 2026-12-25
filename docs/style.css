@@ -170,6 +170,6 @@ form{grid-template-columns:minmax(0,1fr) auto;gap:8px}form>label{font-size:0}#ba
 .b .cm{text-align:left;padding-left:2px;color:var(--sub)}
 }
 @media(max-width:560px){.vt .v2{width:46px}.vt .n1{font-size:12px}.tl .t3{width:58px}.tl .t4{width:62px}}
-.v.ex{color:var(--yes);font-weight:700}.v.ex b.x{background:var(--no);border-radius:2px;flex:none}
+.v.ex{color:var(--yes);font-weight:700}.v.ex b.xo{background:var(--no);border-radius:2px;flex:none}
 .tl .rs small{display:block;color:inherit;line-height:1.2}
 @media(max-width:700px){.b .v.ex{letter-spacing:-.06em;font-size:12px}.b .v.ex b{order:0}.b .v.u,.b .v.z{justify-content:flex-start;padding-left:2px}}

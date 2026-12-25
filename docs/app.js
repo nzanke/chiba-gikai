@@ -31,7 +31,7 @@ const res=s=>`<span class="s ${sc(s)}">${s}</span>`,knd=c=>`<span class="k" titl
 // 可決なら反対した会派、否決・不採択なら賛成した会派。請願の項ごとの賛否は合わせて出す
 function brief(b){if(!b.v)return['',b.st==='審議中'?'採決前':'記録なし',[]];const good=GOOD.test(b.st)||b.st==='答申',i=good?2:1,a=S.p.map(x=>x[0]).filter(p=>b.v.some(v=>v[i].includes(p)));
  return good?(a.length?['n','反対',a]:['u','全会一致',[]]):a.length?['y','賛成',a]:['','賛成なし',[]]}
-function vcell(b){const[c,l,a]=brief(b),m=[...new Set(a.map(c1))];if(c==='y'&&m.length>9){const o=[...new Set(S.p.map(x=>x[0]).filter(p=>!a.includes(p)).map(c1))];return`<span class="v y ex" title="${E('賛成：'+a.map(pn).join('、'))}">${o.map(x=>`<b class="x">${E(x)}</b>`).join('')}以外賛成</span>`}return`<span class="v ${c||'z'}" title="${E(l+(a.length?'：'+a.map(pn).join('、'):''))}">${a.length?'':l}${m.map((x,n)=>`<b style="--n:${n}"${n>4?' class="over"':''}>${E(x)}</b>`).join('')}</span>`}
+function vcell(b){const[c,l,a]=brief(b),m=[...new Set(a.map(c1))];if(c==='y'&&m.length>9){const o=[...new Set(S.p.map(x=>x[0]).filter(p=>!a.includes(p)).map(c1))];return`<span class="v y ex" title="${E('賛成：'+a.map(pn).join('、'))}">${o.map(x=>`<b class="xo">${E(x)}</b>`).join('')}以外賛成</span>`}return`<span class="v ${c||'z'}" title="${E(l+(a.length?'：'+a.map(pn).join('、'):''))}">${a.length?'':l}${m.map((x,n)=>`<b style="--n:${n}"${n>4?' class="over"':''}>${E(x)}</b>`).join('')}</span>`}
 const cmc=b=>{const a=b.cm||[];return a.length?a.length>2?a.length+'委員会':a.map(x=>x[0]).join('・'):'–'};
 const by=b=>b.kd==='発'?(b.by?b.by.length>6?b.by.length+'会派':[...new Set(b.by)].join(''):'議員'):b.kd==='請'?'請願':'知事';
 const RK=['可決','承認','同意','認定','採択','答申','継続','否決','不採択','審議中'];
