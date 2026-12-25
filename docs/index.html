@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja" data-v="20261225202236">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>千葉県議会 議案一覧</title>
+<meta name="description" content="千葉県議会の議案・意見書・請願を、会派別の賛否つきで会期ごとに一覧にしたサイト">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDGothic:wght@400;700&family=BIZ+UDPGothic:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css?v=20261225202236">
+</head>
+<body>
+<header><div class="w"><h1><a href="./">千葉県議会 議案一覧</a></h1><label class="q">件名で探す（全会期）<input id="q" type="search" placeholder="議案を検索" aria-label="件名で探す（全会期）"></label><button id="help" type="button" aria-expanded="false">見方</button></div></header>
+<main class="w">
+<section id="about" hidden></section>
+<form id="f" onsubmit="return false">
+<label class="ses">会期<select id="ses"></select></label>
+<div id="bar"><button id="fb" type="button" aria-expanded="false" aria-controls="panel"></button><span id="chips"></span></div>
+<div id="panel" hidden></div>
+</form>
+<div id="line"><p id="sum" aria-live="polite"></p><p id="sinfo" aria-live="polite"></p></div>
+<div id="head" class="r" role="group" aria-label="並べ替え"></div>
+<div id="list"></div>
+</main>
+<footer class="w" id="foot"></footer>
+<script src="app.js?v=20261225202236"></script>
+</body>
+</html>

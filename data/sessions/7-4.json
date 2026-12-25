@@ -1,0 +1,228 @@
+{
+"id": "7-4",
+"y": 7,
+"m": 4,
+"kind": "臨時",
+"start": "",
+"end": "2025-04-18",
+"url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-4-rinji/index.html",
+"parties": [
+"自民党",
+"立憲民",
+"公明党",
+"千政団",
+"共産党",
+"平和党",
+"国民",
+"県民声",
+"北総ダ",
+"リベ民",
+"市民ネ",
+"市民力",
+"有志",
+"野田民",
+"松澤議員",
+"保坂議員",
+"加藤（裕）議員"
+],
+"names": [
+"各 会 派 等 略 称 一 覧",
+"正式名称",
+"略称",
+"自由民主党千葉県議会議員会",
+"自",
+"自民党",
+"立憲民主党千葉県議会議員会",
+"立",
+"立憲民",
+"公明党千葉県議会議員団",
+"公",
+"公明党",
+"千葉新政策議員団",
+"千",
+"千政団",
+"日本共産党千葉県議会議員団",
+"共",
+"共産党",
+"平和の党",
+"平",
+"平和党",
+"国民民主党千葉県議会議員会",
+"国",
+"国 民",
+"千葉県民の声",
+"声",
+"県民声",
+"北総ダッシュの会",
+"北",
+"北総ダ",
+"リベラル民主",
+"リ",
+"リベ民",
+"市民ネットワーク",
+"ネ",
+"市民ネ",
+"市民力",
+"市",
+"有志の会",
+"有",
+"有 志",
+"野田民主の会",
+"野",
+"野田民",
+"無所属（松澤武人議員・保坂康平議員・加藤裕太議員）",
+"無",
+"無所属"
+],
+"com": [
+{
+"n": "総務防災",
+"d": [
+"2025-04-18"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/iinkai/jounin/sinsakekka/r7-4soumu.html",
+"q": 0
+},
+{
+"n": "健康福祉",
+"d": [
+"2025-04-18"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/iinkai/jounin/sinsakekka/r7-4kenpuku.html",
+"q": 2
+},
+{
+"n": "農林水産",
+"d": [
+"2025-04-18"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/iinkai/jounin/sinsakekka/r7-4nourin.html",
+"q": 1
+},
+{
+"n": "県土整備",
+"d": [
+"2025-04-18"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/iinkai/jounin/sinsakekka/r7-4kendo.html",
+"q": 0
+}
+],
+"items": [
+{
+"k": "議1",
+"kd": "議",
+"no": 1,
+"t": "千葉県立都市公園に係る移動等円滑化のために必要な特定公園施設の設置に関する基準を定める条例の一部を改正する条例の制定について",
+"st": "原案可決",
+"d": "2025-04-18",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-4-rinji/documents/giansanpi.pdf",
+"a": true
+}
+],
+"c": [
+[
+"県土整備",
+"原案可決"
+]
+]
+},
+{
+"k": "議2",
+"kd": "議",
+"no": 2,
+"t": "専決処分の承認を求めることについて",
+"st": "承認",
+"d": "2025-04-18",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-4-rinji/documents/giansanpi.pdf",
+"a": true
+}
+],
+"c": [
+[
+"農林水産",
+"承認"
+]
+]
+},
+{
+"k": "議3",
+"kd": "議",
+"no": 3,
+"t": "専決処分の承認を求めることについて",
+"st": "承認",
+"d": "2025-04-18",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党",
+"市民ネ"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-4-rinji/documents/giansanpi.pdf",
+"a": false
+}
+],
+"c": [
+[
+"総務防災",
+"承認"
+]
+]
+},
+{
+"k": "議4",
+"kd": "議",
+"no": 4,
+"t": "専決処分の承認を求めることについて",
+"st": "承認",
+"d": "2025-04-18",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党",
+"北総ダ",
+"リベ民",
+"市民ネ",
+"市民力"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-4-rinji/documents/giansanpi.pdf",
+"a": false
+}
+],
+"c": [
+[
+"健康福祉",
+"承認"
+]
+]
+},
+{
+"k": "議5",
+"kd": "議",
+"no": 5,
+"t": "副知事の選任につき同意を求めることについて",
+"st": "同意",
+"d": "2025-04-18",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-4-rinji/documents/giansanpi.pdf",
+"a": false
+}
+]
+}
+]
+}

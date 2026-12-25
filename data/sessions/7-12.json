@@ -1,0 +1,2415 @@
+{
+"id": "7-12",
+"y": 7,
+"m": 12,
+"kind": "定例",
+"start": "2025-11-20",
+"end": "2025-12-17",
+"url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/index.html",
+"parties": [
+"自民党",
+"立憲民",
+"公明党",
+"千政団",
+"共産党",
+"平和党",
+"国民",
+"県民声",
+"リベ民",
+"市民ネ",
+"市民力",
+"有志",
+"野田民",
+"栗原議員",
+"松澤議員",
+"加藤（裕）議員"
+],
+"names": [
+"各 会 派 等 略 称 一 覧",
+"正式名称",
+"略称",
+"自由民主党千葉県議会議員会",
+"自",
+"自民党",
+"立憲民主党千葉県議会議員会",
+"立",
+"立憲民",
+"公明党千葉県議会議員団",
+"公",
+"公明党",
+"千葉新政策議員団",
+"千",
+"千政団",
+"日本共産党千葉県議会議員団",
+"共",
+"共産党",
+"平和の党",
+"平",
+"平和党",
+"国民民主党千葉県議会議員会",
+"国",
+"国 民",
+"千葉県民の声",
+"声",
+"県民声",
+"リベラル民主",
+"リ",
+"リベ民",
+"市民ネットワーク",
+"ネ",
+"市民ネ",
+"市民力",
+"市",
+"有志の会",
+"有",
+"有 志",
+"野田民主の会",
+"野",
+"野田民",
+"無所属（栗原直也議員・松澤武人議員・加藤裕太議員）",
+"無",
+"無所属"
+],
+"com": [
+{
+"n": "総務防災",
+"d": [
+"2025-12-09"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/iinkai/jounin/sinsakekka/r7-12soumu.html",
+"q": 3
+},
+{
+"n": "総合企画企業",
+"d": [
+"2025-12-09"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/iinkai/jounin/sinsakekka/r7-12souki.html",
+"q": 2
+},
+{
+"n": "健康福祉",
+"d": [
+"2025-12-10"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/iinkai/jounin/sinsakekka/r7-12kenpuku.html",
+"q": 2
+},
+{
+"n": "環境生活警察",
+"d": [
+"2025-12-10"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/iinkai/jounin/sinsakekka/r7-12kankyou.html",
+"q": 2
+},
+{
+"n": "商工労働",
+"d": [
+"2025-12-11"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/iinkai/jounin/sinsakekka/r7-12shoukou.html",
+"q": 1
+},
+{
+"n": "農林水産",
+"d": [
+"2025-12-11"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/iinkai/jounin/sinsakekka/r7-12nourin.html",
+"q": 4
+},
+{
+"n": "県土整備",
+"d": [
+"2025-12-12"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/iinkai/jounin/sinsakekka/r7-12kendo.html",
+"q": 2
+},
+{
+"n": "文教",
+"d": [
+"2025-12-12"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/iinkai/jounin/sinsakekka/r7-12bunkyou.html",
+"q": 2
+}
+],
+"items": [
+{
+"k": "議1",
+"kd": "議",
+"no": 1,
+"t": "令和7年度千葉県一般会計補正予算（第4号）",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党",
+"市民ネ"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+],
+"c": [
+[
+"総務防災",
+"原案可決"
+],
+[
+"総合企画企業",
+"原案可決"
+],
+[
+"健康福祉",
+"原案可決"
+],
+[
+"環境生活警察",
+"原案可決"
+],
+[
+"商工労働",
+"原案可決"
+],
+[
+"農林水産",
+"原案可決"
+],
+[
+"県土整備",
+"原案可決"
+],
+[
+"文教",
+"原案可決"
+]
+]
+},
+{
+"k": "議2",
+"kd": "議",
+"no": 2,
+"t": "令和7年度千葉県特別会計日本コンベンションセンター国際展示場事業補正予算（第1号）",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党",
+"市民ネ"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+],
+"c": [
+[
+"商工労働",
+"原案可決"
+]
+]
+},
+{
+"k": "議3",
+"kd": "議",
+"no": 3,
+"t": "令和7年度千葉県特別会計港湾整備事業補正予算（第3号）",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+],
+"c": [
+[
+"県土整備",
+"原案可決"
+]
+]
+},
+{
+"k": "議4",
+"kd": "議",
+"no": 4,
+"t": "令和7年度千葉県特別会計土地区画整理事業補正予算（第2号）",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+],
+"c": [
+[
+"県土整備",
+"原案可決"
+]
+]
+},
+{
+"k": "議5",
+"kd": "議",
+"no": 5,
+"t": "令和7年度千葉県特別会計上水道事業会計補正予算（第2号）",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": true
+}
+],
+"c": [
+[
+"総合企画企業",
+"原案可決"
+]
+]
+},
+{
+"k": "議6",
+"kd": "議",
+"no": 6,
+"t": "令和7年度千葉県特別会計工業用水道事業会計補正予算（第2号）",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": true
+}
+],
+"c": [
+[
+"総合企画企業",
+"原案可決"
+]
+]
+},
+{
+"k": "議7",
+"kd": "議",
+"no": 7,
+"t": "令和7年度千葉県特別会計病院事業会計補正予算（第3号）",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": true
+}
+],
+"c": [
+[
+"健康福祉",
+"原案可決"
+]
+]
+},
+{
+"k": "議8",
+"kd": "議",
+"no": 8,
+"t": "令和7年度千葉県特別会計造成土地管理事業会計補正予算（第2号）",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": true
+}
+],
+"c": [
+[
+"総合企画企業",
+"原案可決"
+]
+]
+},
+{
+"k": "議9",
+"kd": "議",
+"no": 9,
+"t": "令和7年度千葉県特別会計流域下水道事業会計補正予算（第2号）",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": true
+}
+],
+"c": [
+[
+"県土整備",
+"原案可決"
+]
+]
+},
+{
+"k": "議10",
+"kd": "議",
+"no": 10,
+"t": "職員の給与に関する条例等の一部を改正する条例の制定について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": true
+}
+],
+"c": [
+[
+"総務防災",
+"原案可決"
+]
+]
+},
+{
+"k": "議11",
+"kd": "議",
+"no": 11,
+"t": "千葉県知事の権限に属する事務の処理の特例に関する条例の一部を改正する条例の制定について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": true
+}
+],
+"c": [
+[
+"県土整備",
+"原案可決"
+]
+]
+},
+{
+"k": "議12",
+"kd": "議",
+"no": 12,
+"t": "住民基本台帳法に基づく本人確認情報の利用及び提供に関する条例等の一部を改正する条例の制定について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党",
+"市民ネ"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+],
+"c": [
+[
+"総務防災",
+"原案可決"
+],
+[
+"商工労働",
+"原案可決"
+],
+[
+"農林水産",
+"原案可決"
+]
+]
+},
+{
+"k": "議13",
+"kd": "議",
+"no": 13,
+"t": "千葉県議会議員及び千葉県知事の選挙における選挙運動用自動車の使用等の公費負担に関する条例の一部を改正する条例の制定について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": true
+}
+],
+"c": [
+[
+"総務防災",
+"原案可決"
+]
+]
+},
+{
+"k": "議14",
+"kd": "議",
+"no": 14,
+"t": "使用料及び手数料条例の一部を改正する条例の制定について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+],
+"c": [
+[
+"総務防災",
+"原案可決"
+],
+[
+"県土整備",
+"原案可決"
+]
+]
+},
+{
+"k": "議15",
+"kd": "議",
+"no": 15,
+"t": "行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例の制定について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党",
+"市民ネ"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+],
+"c": [
+[
+"総務防災",
+"原案可決"
+],
+[
+"健康福祉",
+"原案可決"
+],
+[
+"文教",
+"原案可決"
+]
+]
+},
+{
+"k": "議16",
+"kd": "議",
+"no": 16,
+"t": "児童福祉施設の設備及び運営に関する基準を定める条例等の一部を改正する条例の制定について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+],
+"c": [
+[
+"健康福祉",
+"原案可決"
+]
+]
+},
+{
+"k": "議17",
+"kd": "議",
+"no": 17,
+"t": "千葉県千葉リハビリテーションセンター設置管理条例の一部を改正する条例の制定について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": true
+}
+],
+"c": [
+[
+"健康福祉",
+"原案可決"
+]
+]
+},
+{
+"k": "議18",
+"kd": "議",
+"no": 18,
+"t": "食品衛生法施行条例の一部を改正する条例の制定について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党",
+"市民ネ"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+],
+"c": [
+[
+"健康福祉",
+"原案可決"
+]
+]
+},
+{
+"k": "議19",
+"kd": "議",
+"no": 19,
+"t": "義務教育諸学校等の教育職員の給与等に関する特別措置に関する条例等の一部を改正する条例の制定について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+],
+"c": [
+[
+"文教",
+"原案可決"
+]
+]
+},
+{
+"k": "議20",
+"kd": "議",
+"no": 20,
+"t": "公衆に著しく迷惑をかける暴力的不良行為等の防止に関する条例の一部を改正する条例の制定について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": true
+}
+],
+"c": [
+[
+"環境生活警察",
+"原案可決"
+]
+]
+},
+{
+"k": "議21",
+"kd": "議",
+"no": 21,
+"t": "千葉県水道事業給水条例の一部を改正する条例の制定について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党",
+"市民ネ"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+],
+"c": [
+[
+"総合企画企業",
+"原案可決"
+]
+]
+},
+{
+"k": "議22",
+"kd": "議",
+"no": 22,
+"t": "契約の締結について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+],
+"c": [
+[
+"商工労働",
+"原案可決"
+]
+]
+},
+{
+"k": "議23",
+"kd": "議",
+"no": 23,
+"t": "契約の締結について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": true
+}
+],
+"c": [
+[
+"文教",
+"原案可決"
+]
+]
+},
+{
+"k": "議24",
+"kd": "議",
+"no": 24,
+"t": "契約の締結について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": true
+}
+],
+"c": [
+[
+"文教",
+"原案可決"
+]
+]
+},
+{
+"k": "議25",
+"kd": "議",
+"no": 25,
+"t": "契約の締結について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": true
+}
+],
+"c": [
+[
+"文教",
+"原案可決"
+]
+]
+},
+{
+"k": "議26",
+"kd": "議",
+"no": 26,
+"t": "契約の締結について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+],
+"c": [
+[
+"文教",
+"原案可決"
+]
+]
+},
+{
+"k": "議27",
+"kd": "議",
+"no": 27,
+"t": "契約の締結について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+],
+"c": [
+[
+"文教",
+"原案可決"
+]
+]
+},
+{
+"k": "議28",
+"kd": "議",
+"no": 28,
+"t": "契約の変更について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": true
+}
+],
+"c": [
+[
+"総務防災",
+"原案可決"
+]
+]
+},
+{
+"k": "議29",
+"kd": "議",
+"no": 29,
+"t": "契約の変更について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": true
+}
+],
+"c": [
+[
+"健康福祉",
+"原案可決"
+]
+]
+},
+{
+"k": "議30",
+"kd": "議",
+"no": 30,
+"t": "契約の変更について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": true
+}
+],
+"c": [
+[
+"農林水産",
+"原案可決"
+]
+]
+},
+{
+"k": "議31",
+"kd": "議",
+"no": 31,
+"t": "権利の放棄について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": true
+}
+],
+"c": [
+[
+"商工労働",
+"原案可決"
+]
+]
+},
+{
+"k": "議32",
+"kd": "議",
+"no": 32,
+"t": "訴えの提起について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": true
+}
+],
+"c": [
+[
+"県土整備",
+"原案可決"
+]
+]
+},
+{
+"k": "議33",
+"kd": "議",
+"no": 33,
+"t": "当せん金付証票の発売について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+],
+"c": [
+[
+"総務防災",
+"原案可決"
+]
+]
+},
+{
+"k": "議34",
+"kd": "議",
+"no": 34,
+"t": "指定管理者の指定について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+],
+"c": [
+[
+"健康福祉",
+"原案可決"
+]
+]
+},
+{
+"k": "議35",
+"kd": "議",
+"no": 35,
+"t": "指定管理者の指定について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"市民ネ",
+"市民力"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+],
+"c": [
+[
+"健康福祉",
+"原案可決"
+]
+]
+},
+{
+"k": "議36",
+"kd": "議",
+"no": 36,
+"t": "指定管理者の指定について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"リベ民",
+"市民ネ",
+"市民力"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+],
+"c": [
+[
+"環境生活警察",
+"原案可決"
+]
+]
+},
+{
+"k": "議37",
+"kd": "議",
+"no": 37,
+"t": "指定管理者の指定について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": true
+}
+],
+"c": [
+[
+"環境生活警察",
+"原案可決"
+]
+]
+},
+{
+"k": "議38",
+"kd": "議",
+"no": 38,
+"t": "指定管理者の指定について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党",
+"リベ民",
+"市民ネ",
+"市民力"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+],
+"c": [
+[
+"商工労働",
+"原案可決"
+]
+]
+},
+{
+"k": "議39",
+"kd": "議",
+"no": 39,
+"t": "指定管理者の指定について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"リベ民",
+"市民ネ",
+"市民力"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+],
+"c": [
+[
+"商工労働",
+"原案可決"
+]
+]
+},
+{
+"k": "議40",
+"kd": "議",
+"no": 40,
+"t": "指定管理者の指定について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党",
+"リベ民",
+"市民ネ",
+"市民力"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+],
+"c": [
+[
+"商工労働",
+"原案可決"
+]
+]
+},
+{
+"k": "議41",
+"kd": "議",
+"no": 41,
+"t": "指定管理者の指定について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+],
+"c": [
+[
+"県土整備",
+"原案可決"
+]
+]
+},
+{
+"k": "議42",
+"kd": "議",
+"no": 42,
+"t": "指定管理者の指定について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": true
+}
+],
+"c": [
+[
+"県土整備",
+"原案可決"
+]
+]
+},
+{
+"k": "議43",
+"kd": "議",
+"no": 43,
+"t": "指定管理者の指定について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": true
+}
+],
+"c": [
+[
+"県土整備",
+"原案可決"
+]
+]
+},
+{
+"k": "議44",
+"kd": "議",
+"no": 44,
+"t": "指定管理者の指定について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+],
+"c": [
+[
+"文教",
+"原案可決"
+]
+]
+},
+{
+"k": "議45",
+"kd": "議",
+"no": 45,
+"t": "指定管理者の指定について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+],
+"c": [
+[
+"文教",
+"原案可決"
+]
+]
+},
+{
+"k": "議46",
+"kd": "議",
+"no": 46,
+"t": "指定管理者の指定について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+],
+"c": [
+[
+"文教",
+"原案可決"
+]
+]
+},
+{
+"k": "議47",
+"kd": "議",
+"no": 47,
+"t": "指定管理者の指定について",
+"st": "原案可決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": true
+}
+],
+"c": [
+[
+"文教",
+"原案可決"
+]
+]
+},
+{
+"k": "議48",
+"kd": "議",
+"no": 48,
+"t": "公安委員会委員の任命につき同意を求めることについて",
+"st": "同意",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+]
+},
+{
+"k": "議49",
+"kd": "議",
+"no": 49,
+"t": "収用委員会委員の任命につき同意を求めることについて",
+"st": "同意",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+]
+},
+{
+"k": "議50",
+"kd": "議",
+"no": 50,
+"t": "収用委員会委員の任命につき同意を求めることについて",
+"st": "同意",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+]
+},
+{
+"k": "議51",
+"kd": "議",
+"no": 51,
+"t": "収用委員会委員の任命につき同意を求めることについて",
+"st": "同意",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+]
+},
+{
+"k": "議52",
+"kd": "議",
+"no": 52,
+"t": "収用委員会委員の任命につき同意を求めることについて",
+"st": "同意",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+]
+},
+{
+"k": "議53",
+"kd": "議",
+"no": 53,
+"t": "収用委員会委員の任命につき同意を求めることについて",
+"st": "同意",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+]
+},
+{
+"k": "議54",
+"kd": "議",
+"no": 54,
+"t": "収用委員会委員の任命につき同意を求めることについて",
+"st": "同意",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [
+"共産党"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": false
+}
+]
+},
+{
+"k": "議55",
+"kd": "議",
+"no": 55,
+"t": "土地利用審査会委員の任命につき同意を求めることについて",
+"st": "同意",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": true
+}
+]
+},
+{
+"k": "議56",
+"kd": "議",
+"no": 56,
+"t": "土地利用審査会委員の任命につき同意を求めることについて",
+"st": "同意",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": true
+}
+]
+},
+{
+"k": "議57",
+"kd": "議",
+"no": 57,
+"t": "土地利用審査会委員の任命につき同意を求めることについて",
+"st": "同意",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": true
+}
+]
+},
+{
+"k": "議58",
+"kd": "議",
+"no": 58,
+"t": "土地利用審査会委員の任命につき同意を求めることについて",
+"st": "同意",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": true
+}
+]
+},
+{
+"k": "議59",
+"kd": "議",
+"no": 59,
+"t": "土地利用審査会委員の任命につき同意を求めることについて",
+"st": "同意",
+"d": "2025-12-17",
+"v": [
+{
+"w": "n",
+"p": [],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/giansanpi.pdf",
+"a": true
+}
+]
+},
+{
+"k": "発1",
+"kd": "発",
+"no": 1,
+"t": "巨大災害発生に対する対応体制整備を求める意見書について",
+"st": "否決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "y",
+"p": [
+"立憲民",
+"公明党",
+"千政団",
+"共産党",
+"平和党",
+"国民",
+"県民声",
+"リベ民",
+"市民力",
+"野田民",
+"栗原議員"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/hatugiansanpi.pdf"
+}
+],
+"by": "公",
+"cm": [
+"総務防災"
+]
+},
+{
+"k": "発2",
+"kd": "発",
+"no": 2,
+"t": "地方税財源の充実確保を求める意見書について",
+"st": "否決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "y",
+"p": [
+"立憲民",
+"公明党",
+"千政団",
+"共産党",
+"平和党",
+"国民",
+"県民声",
+"リベ民",
+"市民ネ",
+"市民力",
+"有志",
+"野田民",
+"栗原議員"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/hatugiansanpi.pdf"
+}
+],
+"by": "公",
+"cm": [
+"総務防災"
+]
+},
+{
+"k": "発3",
+"kd": "発",
+"no": 3,
+"t": "衆議院の定数削減中止を求める意見書について",
+"st": "否決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "y",
+"p": [
+"共産党",
+"平和党",
+"リベ民",
+"市民ネ"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/hatugiansanpi.pdf"
+}
+],
+"by": "共",
+"cm": [
+"総務防災"
+]
+},
+{
+"k": "発4",
+"kd": "発",
+"no": 4,
+"t": "自民・維新連立政権による衆議院定数削減案の撤回を求める意見書について",
+"st": "否決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "y",
+"p": [
+"共産党",
+"平和党",
+"リベ民",
+"市民ネ",
+"市民力",
+"有志"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/hatugiansanpi.pdf"
+}
+],
+"by": "ネ、平、リ",
+"cm": [
+"総務防災"
+]
+},
+{
+"k": "発5",
+"kd": "発",
+"no": 5,
+"t": "高市首相の「台湾発言」と大軍拡路線の撤回を求める意見書について",
+"st": "否決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "y",
+"p": [
+"共産党",
+"リベ民",
+"市民ネ"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/hatugiansanpi.pdf"
+}
+],
+"by": "共",
+"cm": [
+"総合企画企業"
+]
+},
+{
+"k": "発6",
+"kd": "発",
+"no": 6,
+"t": "核兵器禁止条約への署名を求める意見書について",
+"st": "否決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "y",
+"p": [
+"共産党",
+"平和党",
+"リベ民",
+"市民ネ",
+"市民力"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/hatugiansanpi.pdf"
+}
+],
+"by": "共",
+"cm": [
+"総合企画企業"
+]
+},
+{
+"k": "発7",
+"kd": "発",
+"no": 7,
+"t": "攻撃型原子力潜水艦の建造・運用を断念することを求める意見書について",
+"st": "否決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "y",
+"p": [
+"共産党",
+"平和党",
+"リベ民",
+"市民ネ",
+"市民力"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/hatugiansanpi.pdf"
+}
+],
+"by": "ネ、平、リ",
+"cm": [
+"総合企画企業"
+]
+},
+{
+"k": "発8",
+"kd": "発",
+"no": 8,
+"t": "地方の福祉人材確保の取組に向けた財政措置を求める意見書について",
+"st": "否決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "y",
+"p": [
+"立憲民",
+"公明党",
+"千政団",
+"共産党",
+"平和党",
+"国民",
+"県民声",
+"リベ民",
+"市民ネ",
+"市民力",
+"野田民",
+"栗原議員"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/hatugiansanpi.pdf"
+}
+],
+"by": "公",
+"cm": [
+"健康福祉"
+]
+},
+{
+"k": "発9",
+"kd": "発",
+"no": 9,
+"t": "危機的状況にある自治体病院の存続に向けた財政支援を求める意見書について",
+"st": "否決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "y",
+"p": [
+"立憲民",
+"公明党",
+"千政団",
+"共産党",
+"平和党",
+"国民",
+"県民声",
+"リベ民",
+"市民ネ",
+"市民力",
+"有志",
+"野田民",
+"栗原議員"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/hatugiansanpi.pdf"
+}
+],
+"by": "公",
+"cm": [
+"健康福祉"
+]
+},
+{
+"k": "発10",
+"kd": "発",
+"no": 10,
+"t": "生活保護基準引き下げ訴訟最高裁判決を踏まえた早期全面解決を求める意見書について",
+"st": "否決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "y",
+"p": [
+"共産党",
+"平和党",
+"リベ民",
+"市民ネ",
+"市民力"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/hatugiansanpi.pdf"
+}
+],
+"by": "共",
+"cm": [
+"健康福祉"
+]
+},
+{
+"k": "発11",
+"kd": "発",
+"no": 11,
+"t": "市販薬と同様の医療用医薬品（OTC類似薬）の保険外しや患者負担増の方針撤回を求める意見書について",
+"st": "否決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "y",
+"p": [
+"共産党",
+"平和党",
+"市民ネ",
+"市民力"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/hatugiansanpi.pdf"
+}
+],
+"by": "共",
+"cm": [
+"健康福祉"
+]
+},
+{
+"k": "発12",
+"kd": "発",
+"no": 12,
+"t": "介護保険制度の「改定」を許さず抜本的拡充を求める意見書について",
+"st": "否決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "y",
+"p": [
+"共産党",
+"平和党",
+"リベ民",
+"市民ネ",
+"市民力"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/hatugiansanpi.pdf"
+}
+],
+"by": "共",
+"cm": [
+"健康福祉"
+]
+},
+{
+"k": "発13",
+"kd": "発",
+"no": 13,
+"t": "命と健康を守るため改定率10％を超える診療報酬の引き上げを求める意見書について",
+"st": "否決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "y",
+"p": [
+"共産党",
+"平和党",
+"リベ民",
+"市民ネ",
+"市民力"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/hatugiansanpi.pdf"
+}
+],
+"by": "共",
+"cm": [
+"健康福祉"
+]
+},
+{
+"k": "発14",
+"kd": "発",
+"no": 14,
+"t": "介護保険第10期の改定において利用者負担を増やさないよう求める意見書について",
+"st": "否決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "y",
+"p": [
+"共産党",
+"平和党",
+"リベ民",
+"市民ネ",
+"市民力"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/hatugiansanpi.pdf"
+}
+],
+"by": "ネ、平",
+"cm": [
+"健康福祉"
+]
+},
+{
+"k": "発15",
+"kd": "発",
+"no": 15,
+"t": "太陽光発電設備のリサイクル推進及び適正な廃棄処理に関する意見書について",
+"st": "否決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "y",
+"p": [
+"立憲民",
+"公明党",
+"千政団",
+"共産党",
+"平和党",
+"国民",
+"県民声",
+"リベ民",
+"市民ネ",
+"市民力",
+"野田民",
+"栗原議員"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/hatugiansanpi.pdf"
+}
+],
+"by": "公",
+"cm": [
+"環境生活警察"
+]
+},
+{
+"k": "発16",
+"kd": "発",
+"no": 16,
+"t": "労働時間規制緩和を撤回し、賃上げと労働時間短縮を求める意見書について",
+"st": "否決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "y",
+"p": [
+"立憲民",
+"共産党",
+"平和党",
+"リベ民",
+"市民ネ",
+"市民力",
+"野田民",
+"栗原議員"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/hatugiansanpi.pdf"
+}
+],
+"by": "共",
+"cm": [
+"商工労働"
+]
+},
+{
+"k": "発17",
+"kd": "発",
+"no": 17,
+"t": "二酸化炭素回収・貯留（CCS）事業の中止を求める意見書について",
+"st": "否決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "y",
+"p": [
+"共産党",
+"平和党",
+"リベ民",
+"市民ネ"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/hatugiansanpi.pdf"
+}
+],
+"by": "共",
+"cm": [
+"商工労働"
+]
+},
+{
+"k": "発18",
+"kd": "発",
+"no": 18,
+"t": "直接支払いによる農家の所得補償制度を求める意見書について",
+"st": "否決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "y",
+"p": [
+"共産党",
+"平和党",
+"リベ民",
+"市民ネ",
+"市民力",
+"有志"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/hatugiansanpi.pdf"
+}
+],
+"by": "共",
+"cm": [
+"農林水産"
+]
+},
+{
+"k": "発19",
+"kd": "発",
+"no": 19,
+"t": "イネの節水型乾田直播栽培を安易に普及せず、水田の多面的機能を維持することを求める意見書について",
+"st": "否決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "y",
+"p": [
+"共産党",
+"リベ民",
+"市民ネ",
+"市民力",
+"有志"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/hatugiansanpi.pdf"
+}
+],
+"by": "ネ、リ",
+"cm": [
+"農林水産"
+]
+},
+{
+"k": "発20",
+"kd": "発",
+"no": 20,
+"t": "被選挙権年齢の引下げ等若い世代の政治参加の拡大を求める意見書について",
+"st": "否決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "y",
+"p": [
+"立憲民",
+"共産党",
+"平和党",
+"国民",
+"リベ民",
+"市民力",
+"野田民",
+"栗原議員"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/hatugiansanpi.pdf"
+}
+],
+"by": "立、国、栗原議員",
+"cm": [
+"総務防災",
+"文教"
+]
+},
+{
+"k": "発21",
+"kd": "発",
+"no": 21,
+"t": "脳脊髄液漏出症患者の救済を求める意見書について",
+"st": "否決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "y",
+"p": [
+"立憲民",
+"公明党",
+"千政団",
+"共産党",
+"平和党",
+"国民",
+"県民声",
+"リベ民",
+"市民ネ",
+"市民力",
+"野田民",
+"栗原議員"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/hatugiansanpi.pdf"
+}
+],
+"by": "公",
+"cm": [
+"健康福祉",
+"環境生活警察"
+]
+},
+{
+"k": "発22",
+"kd": "発",
+"no": 22,
+"t": "多文化共生のための社会基盤整備を求める意見書について",
+"st": "否決",
+"d": "2025-12-17",
+"v": [
+{
+"w": "y",
+"p": [
+"立憲民",
+"共産党",
+"平和党",
+"国民",
+"県民声",
+"リベ民",
+"市民ネ",
+"市民力",
+"野田民",
+"栗原議員"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/hatugiansanpi.pdf"
+}
+],
+"by": "立、栗原議員",
+"cm": [
+"総合企画企業",
+"健康福祉",
+"商工労働",
+"文教"
+]
+},
+{
+"k": "請58",
+"kd": "請",
+"no": 58,
+"t": "医療機関の事業と経営維持のために診療報酬の充分な引き上げを求める意見書の提出について",
+"st": "不採択",
+"d": "2025-12-17",
+"cm": [
+"健康福祉"
+],
+"pdf": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/seigan58gou.pdf",
+"v": [
+{
+"w": "y",
+"p": [
+"立憲民",
+"千政団",
+"共産党",
+"平和党",
+"リベ民",
+"市民ネ",
+"市民力",
+"野田民",
+"栗原議員"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/seigansanpi.pdf"
+}
+],
+"c": [
+[
+"健康福祉",
+"不採択"
+]
+]
+},
+{
+"k": "請59",
+"kd": "請",
+"no": 59,
+"t": "政務活動費の情報公開推進に関することについて",
+"st": "不採択1から5項",
+"d": "2025-12-17",
+"cm": [
+"議会運営"
+],
+"pdf": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/seigan59gou.pdf",
+"v": [
+{
+"w": "y",
+"p": [
+"立憲民",
+"共産党",
+"平和党",
+"リベ民",
+"市民ネ",
+"市民力",
+"野田民",
+"栗原議員"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/seigansanpi.pdf",
+"s": "第1項ないし第5項"
+}
+]
+},
+{
+"k": "請60",
+"kd": "請",
+"no": 60,
+"t": "県議選一票の較差を2.0倍未満にすることを求めることについて",
+"st": "不採択",
+"d": "2025-12-17",
+"cm": [
+"議会運営"
+],
+"pdf": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/seigan60gou.pdf",
+"v": [
+{
+"w": "y",
+"p": [
+"共産党",
+"平和党",
+"県民声",
+"リベ民",
+"市民ネ",
+"市民力",
+"野田民"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/seigansanpi.pdf"
+}
+]
+},
+{
+"k": "請61",
+"kd": "請",
+"no": 61,
+"t": "せめて小学校学級担任産育休の教員未配置をなくすことを求めることについて",
+"st": "不採択1から3項",
+"d": "2025-12-17",
+"cm": [
+"文教"
+],
+"pdf": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/seigan61gou.pdf",
+"v": [
+{
+"w": "y",
+"p": [
+"立憲民",
+"千政団",
+"共産党",
+"平和党",
+"県民声",
+"リベ民",
+"市民ネ",
+"市民力",
+"野田民",
+"栗原議員"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/seigansanpi.pdf",
+"s": "第1項"
+},
+{
+"w": "y",
+"p": [
+"千政団",
+"共産党",
+"平和党",
+"県民声",
+"リベ民",
+"市民ネ",
+"市民力"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/seigansanpi.pdf",
+"s": "第2項、第3項"
+}
+],
+"c": [
+[
+"文教",
+"不採択 1から3項"
+]
+]
+},
+{
+"k": "請62",
+"kd": "請",
+"no": 62,
+"t": "2025年度すべての子どもたちにゆきとどいた教育を求めることについて",
+"st": "不採択1から11項",
+"d": "2025-12-17",
+"cm": [
+"総務防災",
+"文教"
+],
+"pdf": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/seigan62gou.pdf",
+"v": [
+{
+"w": "y",
+"p": [
+"立憲民",
+"共産党",
+"平和党",
+"リベ民",
+"市民ネ",
+"市民力",
+"有志",
+"野田民",
+"栗原議員"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/seigansanpi.pdf",
+"s": "第1項、第6項、第9項、第10項"
+},
+{
+"w": "y",
+"p": [
+"共産党",
+"平和党",
+"リベ民",
+"市民ネ",
+"市民力",
+"有志"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/seigansanpi.pdf",
+"s": "第4項、第5項"
+},
+{
+"w": "y",
+"p": [
+"共産党",
+"平和党",
+"市民ネ",
+"市民力",
+"有志"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/seigansanpi.pdf",
+"s": "第2項、第3項、第7項、第8項、第11項"
+}
+],
+"c": [
+[
+"総務防災",
+"不採択 1から5項"
+],
+[
+"文教",
+"不採択 6から11項"
+]
+]
+},
+{
+"k": "請63",
+"kd": "請",
+"no": 63,
+"t": "障害者総合支援法第7条の適切な運用を求めることについて",
+"st": "不採択1から5項",
+"d": "2025-12-17",
+"cm": [
+"健康福祉"
+],
+"pdf": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/seigan63gou.pdf",
+"v": [
+{
+"w": "y",
+"p": [
+"立憲民",
+"千政団",
+"共産党",
+"平和党",
+"県民声",
+"リベ民",
+"市民ネ",
+"市民力",
+"有志",
+"野田民",
+"栗原議員"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/seigansanpi.pdf",
+"s": "第1項ないし第5項"
+}
+],
+"c": [
+[
+"健康福祉",
+"不採択 1から5項"
+]
+]
+},
+{
+"k": "請64",
+"kd": "請",
+"no": 64,
+"t": "所得補償(直接支払い)制度の実現を求める意見書の提出について",
+"st": "不採択",
+"d": "2025-12-17",
+"cm": [
+"農林水産"
+],
+"pdf": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/seigan64gou.pdf",
+"v": [
+{
+"w": "y",
+"p": [
+"立憲民",
+"千政団",
+"共産党",
+"平和党",
+"リベ民",
+"市民ネ",
+"市民力",
+"有志",
+"野田民",
+"栗原議員"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/seigansanpi.pdf"
+}
+],
+"c": [
+[
+"農林水産",
+"不採択"
+]
+]
+},
+{
+"k": "請65",
+"kd": "請",
+"no": 65,
+"t": "日本政府に核兵器禁止条約への署名・批准をもとめる意見書の提出について",
+"st": "不採択",
+"d": "2025-12-17",
+"cm": [
+"総合企画企業"
+],
+"pdf": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/seigan65gou.pdf",
+"v": [
+{
+"w": "y",
+"p": [
+"共産党",
+"平和党",
+"リベ民",
+"市民ネ",
+"市民力"
+],
+"u": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/documents/seigansanpi.pdf"
+}
+],
+"c": [
+[
+"総合企画企業",
+"不採択"
+]
+]
+}
+]
+}
